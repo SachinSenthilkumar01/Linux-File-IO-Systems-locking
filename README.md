@@ -151,11 +151,9 @@ int main(int argc, char *argv[]) {
 
 
 <img width="1350" height="479" alt="image" src="https://github.com/user-attachments/assets/1d0b454b-13af-4cba-8ec6-e288a1f65eff" />
-## RESULT 
-Thus The Code runs successfully and the output has been Received
 
 
 
 
-# RESULT:
+## RESULT:
 The programs are executed successfully.
